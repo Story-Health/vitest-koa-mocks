@@ -8,7 +8,7 @@
   "author": "Story Health",
   "repository": {
     "type": "git",
-    "url": "git@github.com:Story-Health/vitest-koa-mocks.git"
+    "url": "git+https://github.com/Story-Health/vitest-koa-mocks.git"
   },
   "bugs": {
     "url": "https://github.com/Story-Health/vitest-koa-mocks/issues"
